@@ -1,0 +1,11 @@
+{
+  "name": "stickman-motion",
+  "owner": {"name": "stickman-motion"},
+  "plugins": [
+    {
+      "name": "stickman-motion",
+      "source": "./",
+      "description": "Stick-figure explainer videos with Remotion, written and reviewed by Claude."
+    }
+  ]
+}

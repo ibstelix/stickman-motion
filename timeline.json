@@ -1,0 +1,11 @@
+{
+  "fps": 30,
+  "duration": 22,
+  "bpm": 120,
+  "hook": { "islands": 0.0, "left": 0.3, "l1": 0.4, "right": 1.6, "l2": 1.7, "exit": 3.5 },
+  "jump": { "cap": 3.7, "run": 3.7, "takeoff": 4.6, "shock": 4.9, "fall": 5.4, "hands": 6.8, "climb": 7.3, "up": 7.8, "think": 8.1, "exit": 9.4 },
+  "bridge": { "drop": 9.5, "land": 10.1, "cap": 10.4, "exit": 11.9 },
+  "send": { "cap": 12.1, "drop": 12.4, "arrive": 13.5, "joy": 13.6 },
+  "back": { "cap": 14.6, "drop": 14.7, "arrive": 15.8, "joy": 15.9, "exit": 16.9 },
+  "end": { "logo": 17.4 }
+}

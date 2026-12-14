@@ -1,0 +1,28 @@
+{
+  "name": "stickman-motion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Procedural stick-figure explainer videos with Remotion: an IK skeleton, pose blending, timeline-synced procedural sound, 9:16 / 4:5 / 1:1 output. Also a Claude Code plugin with a skill that writes these films for you.",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio",
+    "draft": "remotion render Demo out/draft.mp4 --scale=0.5 --crf=28",
+    "render": "remotion render Demo out/demo.mp4 --crf=18",
+    "render:4x5": "remotion render Demo4x5 out/demo-4x5.mp4 --crf=18",
+    "render:1x1": "remotion render Demo1x1 out/demo-1x1.mp4 --crf=18",
+    "sfx": "node scripts/py.mjs -m sfx sfx/cues/demo.py",
+    "sheet": "node scripts/sheet.mjs",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@remotion/cli": "4.0.529",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

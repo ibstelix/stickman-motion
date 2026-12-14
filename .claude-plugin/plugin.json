@@ -1,0 +1,7 @@
+{
+  "name": "stickman-motion",
+  "version": "0.1.0",
+  "description": "Procedural stick-figure explainer videos with Remotion: an IK skeleton, pose blending, themes, timeline-synced sound and a self-review loop. Ships a skill that writes these films for you.",
+  "license": "MIT",
+  "keywords": ["remotion", "animation", "stickman", "video", "explainer", "motion-design"]
+}
